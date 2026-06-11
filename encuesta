@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Encuesta de satisfacción de cuadrilla de topografía</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    padding: 10px;
+    max-width: 600px;
+    margin: auto;
+  }
+
+  h2 {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .campo {
+    margin-bottom: 15px;
+  }
+
+  .campo label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+  }
+
+  input[type="text"],
+  textarea {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+
+  textarea {
+    height: 100px;
+    resize: vertical;
+  }
+
+  .pregunta {
+    margin-bottom: 25px;
+  }
+
+  .pregunta p {
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+
+  .opciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .opciones div {
+    flex: 1 1 45%;
+    min-width: 120px;
+    display: flex;
+    align-items: center;
+  }
+
+  .opciones label {
+    margin-left: 5px;
+  }
+
+  button {
+    margin-top: 20px;
+    padding: 12px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: white;
+    width: 100%;
+  }
+
+  button:hover {
+    background-color: #0056b3;
+  }
+</style>
+</head>
+<body>
+
+<h2>Encuesta de satisfacción de cuadrilla de topografía</h2>
+
+<div id="encuesta">
+
+  <div class="campo">
+    <label for="evaluador">Evaluador:</label>
+    <input type="text" id="evaluador" placeholder="Nombre del evaluador">
+  </div>
+
+  <div class="campo">
+    <label for="puesto">Puesto:</label>
+    <input type="text" id="puesto" placeholder="Puesto">
+  </div>
+
+  <div class="campo">
+    <label for="obra">Obra:</label>
+    <input type="text" id="obra" placeholder="Nombre de la obra">
+  </div>
+
+  <div class="campo">
+    <label for="descripcion">Descripción de trabajos:</label>
+    <textarea id="descripcion" placeholder="Describa los trabajos realizados"></textarea>
+  </div>
+
+  <div class="pregunta">
+    <p>1. ¿Cómo calificaría la calidad de los trabajos ejecutados por la cuadrilla de topografía?</p>
+    <div class="opciones">
+      <div><input type="radio" name="pregunta1" value="Excelente"><label>Excelente</label></div>
+      <div><input type="radio" name="pregunta1" value="Bueno"><label>Bueno</label></div>
+      <div><input type="radio" name="pregunta1" value="Regular"><label>Regular</label></div>
+      <div><input type="radio" name="pregunta1" value="Malo"><label>Malo</label></div>
+      <div><input type="radio" name="pregunta1" value="Pésimo"><label>Pésimo</label></div>
+    </div>
+  </div>
+
+  <div class="pregunta">
+    <p>2. ¿Cómo calificaría la precisión y confiabilidad de la información topográfica proporcionada?</p>
+    <div class="opciones">
+      <div><input type="radio" name="pregunta2" value="Excelente"><label>Excelente</label></div>
+      <div><input type="radio" name="pregunta2" value="Bueno"><label>Bueno</label></div>
+      <div><input type="radio" name="pregunta2" value="Regular"><label>Regular</label></div>
+      <div><input type="radio" name="pregunta2" value="Malo"><label>Malo</label></div>
+      <div><input type="radio" name="pregunta2" value="Pésimo"><label>Pésimo</label></div>
+    </div>
+  </div>
+
+  <div class="pregunta">
+    <p>3. ¿Cómo calificaría la comunicación y coordinación de la cuadrilla de topografía con el personal de obra?</p>
+    <div class="opciones">
+      <div><input type="radio" name="pregunta3" value="Excelente"><label>Excelente</label></div>
+      <div><input type="radio" name="pregunta3" value="Bueno"><label>Bueno</label></div>
+      <div><input type="radio" name="pregunta3" value="Regular"><label>Regular</label></div>
+      <div><input type="radio" name="pregunta3" value="Malo"><label>Malo</label></div>
+      <div><input type="radio" name="pregunta3" value="Pésimo"><label>Pésimo</label></div>
+    </div>
+  </div>
+
+  <div class="pregunta">
+    <p>4. ¿Cómo calificaría la capacidad de la cuadrilla de topografía para resolver incidencias o problemas en campo?</p>
+    <div class="opciones">
+      <div><input type="radio" name="pregunta4" value="Excelente"><label>Excelente</label></div>
+      <div><input type="radio" name="pregunta4" value="Bueno"><label>Bueno</label></div>
+      <div><input type="radio" name="pregunta4" value="Regular"><label>Regular</label></div>
+      <div><input type="radio" name="pregunta4" value="Malo"><label>Malo</label></div>
+      <div><input type="radio" name="pregunta4" value="Pésimo"><label>Pésimo</label></div>
+    </div>
+  </div>
+
+  <div class="pregunta">
+    <p>5. ¿Cómo calificaría su nivel de satisfacción general con el servicio proporcionado por la cuadrilla de topografía?</p>
+    <div class="opciones">
+      <div><input type="radio" name="pregunta5" value="Excelente"><label>Excelente</label></div>
+      <div><input type="radio" name="pregunta5" value="Bueno"><label>Bueno</label></div>
+      <div><input type="radio" name="pregunta5" value="Regular"><label>Regular</label></div>
+      <div><input type="radio" name="pregunta5" value="Malo"><label>Malo</label></div>
+      <div><input type="radio" name="pregunta5" value="Pésimo"><label>Pésimo</label></div>
+    </div>
+  </div>
+
+</div>
+
+<button onclick="enviarWhatsApp()">Compartir encuesta por WhatsApp</button>
+
+<script>
+function enviarWhatsApp() {
+
+  const evaluador = document.getElementById('evaluador').value || '[No especificado]';
+  const puesto = document.getElementById('puesto').value || '[No especificado]';
+  const obra = document.getElementById('obra').value || '[No especificado]';
+  const descripcion = document.getElementById('descripcion').value || '[No especificado]';
+
+  const respuestas = [];
+
+  for (let i = 1; i <= 5; i++) {
+    const sel = document.querySelector(`input[name="pregunta${i}"]:checked`);
+    respuestas.push(sel ? sel.value : '[No respondido]');
+  }
+
+  let mensaje = `ENCUESTA DE SATISFACCIÓN DE CUADRILLA DE TOPOGRAFÍA\n\n`;
+
+  mensaje += `Evaluador: ${evaluador}\n`;
+  mensaje += `Puesto: ${puesto}\n`;
+  mensaje += `Obra: ${obra}\n`;
+  mensaje += `Descripción de trabajos: ${descripcion}\n\n`;
+
+  mensaje += `1. Calidad de los trabajos ejecutados: ${respuestas[0]}\n`;
+  mensaje += `2. Precisión y confiabilidad de la información: ${respuestas[1]}\n`;
+  mensaje += `3. Comunicación y coordinación con obra: ${respuestas[2]}\n`;
+  mensaje += `4. Solución de incidencias en campo: ${respuestas[3]}\n`;
+  mensaje += `5. Satisfacción general con el servicio: ${respuestas[4]}`;
+
+  const url = `https://wa.me/?text=${encodeURIComponent(mensaje)}`;
+  window.open(url, '_blank');
+}
+</script>
+
+</body>
+</html>
